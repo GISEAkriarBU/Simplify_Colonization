@@ -32,10 +32,13 @@ public class NavalUnit : Unit
     private GameObject passengerParent;
     public GameObject PassengerParent { get { return passengerParent; } }
 
+<<<<<<< HEAD
     [SerializeField]
     private List<Cargo> cargoList = new List<Cargo>();
     public List<Cargo> CargoList { get { return cargoList; } set { cargoList = value; } }
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     public void UnitInit(GameManager gameMgr, Faction fact, NavalUnitData data)
     {
         base.gameMgr = gameMgr;
@@ -60,6 +63,7 @@ public class NavalUnit : Unit
 
         if (targetHex.HexType != HexType.Ocean)
         {
+<<<<<<< HEAD
             if (targetHex.HasTown)
             {
                 if (targetHex.Town.Faction != gameMgr.PlayerFaction)
@@ -71,6 +75,13 @@ public class NavalUnit : Unit
     }
 
     public override void StayOnHex(Hex hex)
+=======
+            StayOnHex(curHex);
+        }
+    }
+
+    protected override void StayOnHex(Hex hex)
+>>>>>>> parent of 9e7bc3e (update  new edition)
     {
         base.StayOnHex(hex);
 
@@ -84,6 +95,7 @@ public class NavalUnit : Unit
             passenger.CurHex = hex;
             passenger.CurPos = hex.Pos;
         }
+<<<<<<< HEAD
 
         gameMgr.CheckUnmetFaction(this);
 
@@ -120,5 +132,7 @@ public class NavalUnit : Unit
         }
         //Debug.Log("Added Cargo");
         return newCargo.Quantity;
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 }

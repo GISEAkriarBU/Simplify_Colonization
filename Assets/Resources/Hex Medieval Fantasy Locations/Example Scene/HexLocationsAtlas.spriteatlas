@@ -2,7 +2,10 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!687078895 &4343727234628468602
 SpriteAtlas:
+<<<<<<< HEAD
   serializedVersion: 2
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -528,4 +531,7 @@ SpriteAtlas:
   m_RenderDataMap: {}
   m_Tag: HexLocationsAtlas
   m_IsVariant: 0
+<<<<<<< HEAD
   m_Guid: a4ae1e0f39d460d48a8674e05546dc22
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)

@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 using System.Collections;
 using UnityEngine;
+=======
+using UnityEngine;
+using System.Collections;
+>>>>>>> parent of 9e7bc3e (update  new edition)
 
 public class AIManager : MonoBehaviour
 {
@@ -24,6 +29,7 @@ public class AIManager : MonoBehaviour
 
     private void AutoMoveToHex(Unit unit)
     {
+<<<<<<< HEAD
         unit.ShowHideSprite(true);
 
         if (unit.DestinationHex != null)
@@ -39,6 +45,17 @@ public class AIManager : MonoBehaviour
         }
         else
             RandomMoveOneHex(unit);
+=======
+        int n = Random.Range(0, 6);
+
+        Hex toGoHex = HexCalculator.FindHexByDir(unit.CurHex, (HexDirection)n, GameManager.instance.AllHexes);
+
+        if (toGoHex == null)
+            return;
+
+        unit.ShowHideSprite(true);
+        unit.PrepareMoveToHex(toGoHex);
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     private IEnumerator EnemyUnitMoves()
@@ -50,6 +67,7 @@ public class AIManager : MonoBehaviour
             if (faction == GameManager.instance.PlayerFaction)
                 continue;
 
+<<<<<<< HEAD
             for (int i = 0; i < faction.Units.Count; i++)
             {
                 GameManager.instance.SelectAiUnit(faction.Units[i]);
@@ -61,6 +79,20 @@ public class AIManager : MonoBehaviour
                     continue;
                 //Debug.Log("Move");
                 AutoMoveToHex(faction.Units[i]);
+=======
+
+            foreach (Unit unit in faction.Units)
+            {
+                GameManager.instance.SelectAiUnit(unit);
+
+                if (unit.Visible)
+                    CameraController.instance.MoveCamera(unit.CurPos);
+
+                if (unit.UnitStatus == UnitStatus.OnBoard)
+                    continue;
+                //Debug.Log("Move");
+                AutoMoveToHex(unit);
+>>>>>>> parent of 9e7bc3e (update  new edition)
 
                 yield return new WaitForSeconds(0.1f);
             }
@@ -72,7 +104,12 @@ public class AIManager : MonoBehaviour
         //Debug.Log("Release Mouse");
         //Debug.Log("New Turn");
 
+<<<<<<< HEAD
         GameManager.instance.StartNewTurn();
+=======
+        GameManager.instance.PlayerTurn = true;
+        GameManager.instance.SelectPlayerFirstUnit();
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void StartAITurn()
@@ -81,6 +118,7 @@ public class AIManager : MonoBehaviour
         Cursor.visible = false;
         StartCoroutine(EnemyUnitMoves());
     }
+<<<<<<< HEAD
 
     public void RandomMoveOneHex(Unit unit)
     {
@@ -155,4 +193,6 @@ public class AIManager : MonoBehaviour
         else
             return null;
     }
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 }

@@ -10,5 +10,8 @@ public class FactionData : ScriptableObject
     public Sprite unitIcon;
     public Sprite townIcon;
     public bool isTropicalNatives;
+<<<<<<< HEAD
     public Sprite leaderSprite;
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 }

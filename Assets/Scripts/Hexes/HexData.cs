@@ -7,7 +7,11 @@ public class HexData : ScriptableObject
     public HexType type;
     public Sprite[] terrainSprites;
     public Sprite[] forestSprites;
+<<<<<<< HEAD
 
     public int[] resourceYield = new int[8];
+=======
+    public int[] resourceYield;
+>>>>>>> parent of 9e7bc3e (update  new edition)
     public int moveCost;
 }

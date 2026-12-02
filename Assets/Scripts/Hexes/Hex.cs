@@ -20,6 +20,12 @@ public enum HexType
 
 public class Hex : MonoBehaviour, IPointerClickHandler
 {
+<<<<<<< HEAD
+=======
+    // When true, fog + dark are never shown (set from GameManager "Reveal All Hexes")
+    public static bool RevealAllHexes = false;
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     [SerializeField]
     private int x;
     public int X { get { return x; } set { x = value; } }
@@ -118,13 +124,21 @@ public class Hex : MonoBehaviour, IPointerClickHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Update is called once per frame
     void Update()
     {
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     private void RandomTerrainSprite(Sprite[] sprites)
@@ -172,6 +186,15 @@ public class Hex : MonoBehaviour, IPointerClickHandler
                 moveCost += 1;
             }
         }
+<<<<<<< HEAD
+=======
+
+        if (RevealAllHexes)
+        {
+            ToggleFog(false);
+            ToggleDark(false);
+        }
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void ToggleAllBasicText(bool flag)
@@ -203,12 +226,20 @@ public class Hex : MonoBehaviour, IPointerClickHandler
 
     private void ToggleFog(bool flag)
     {
+<<<<<<< HEAD
         fogSprite.gameObject.SetActive(flag);
+=======
+        fogSprite.gameObject.SetActive(flag && !RevealAllHexes);
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     private void ToggleDark(bool flag)
     {
+<<<<<<< HEAD
         darkSprite.gameObject.SetActive(flag);
+=======
+        darkSprite.gameObject.SetActive(flag && !RevealAllHexes);
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void DiscoverHex()
@@ -227,6 +258,7 @@ public class Hex : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+<<<<<<< HEAD
         if (eventData.button == PointerEventData.InputButton.Right)
         {
             //Debug.Log($"Right Click-Hex:{x}, {y}");
@@ -246,6 +278,25 @@ public class Hex : MonoBehaviour, IPointerClickHandler
                 }
                 else
                     gameMgr.CurUnit.PrepareMoveToHex(this);
+=======
+        Debug.Log($"[Hex] {eventData.button} click on {x},{y}"); //DEBUG - remove later
+
+        if (eventData.button == PointerEventData.InputButton.Right)
+        {
+            if (gameMgr == null || gameMgr.CurUnit == null)
+            {
+                Debug.LogWarning("[Hex] No unit selected (CurUnit is null) - left-click your ship or press Tab first.");
+                return;
+            }
+
+            if (gameMgr.CheckIfHexIsAdjacent(gameMgr.CurUnit.CurHex, this))
+            {
+                gameMgr.CurUnit.PrepareMoveToHex(this);
+            }
+            else
+            {
+                Debug.Log("[Hex] Not adjacent to the selected unit."); //DEBUG - remove later
+>>>>>>> parent of 9e7bc3e (update  new edition)
             }
         }
     }
@@ -255,4 +306,8 @@ public class Hex : MonoBehaviour, IPointerClickHandler
         hasForest = false;
         forestSprite.gameObject.SetActive(false);
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> parent of 9e7bc3e (update  new edition)

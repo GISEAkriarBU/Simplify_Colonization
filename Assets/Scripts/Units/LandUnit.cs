@@ -14,6 +14,7 @@ public enum LandUnitType
     Lumberjacks,
     Carpenters,
     OreMiners,
+<<<<<<< HEAD
     Blacksmiths,
     SugarPlanters,
     TobaccoPlanters,
@@ -30,6 +31,9 @@ public enum LandUnitType
     Statesmen,
     Gunsmiths,
     PettyCriminals
+=======
+    Blacksmiths
+>>>>>>> parent of 9e7bc3e (update  new edition)
 }
 
 public class LandUnit : Unit
@@ -90,10 +94,16 @@ public class LandUnit : Unit
         }
     }
 
+<<<<<<< HEAD
     public void UnitInit(GameManager gameMgr, UIManager uiMgr, Faction fact, LandUnitData data)
     {
         base.gameMgr = gameMgr;
         base.uiMgr = uiMgr;
+=======
+    public void UnitInit(GameManager gameMgr, Faction fact, LandUnitData data)
+    {
+        base.gameMgr = gameMgr;
+>>>>>>> parent of 9e7bc3e (update  new edition)
         faction = fact;
         flagSprite.sprite = fact.ShieldIcon;
 
@@ -133,9 +143,12 @@ public class LandUnit : Unit
         if (unitStatus == UnitStatus.Clearing)
             return;
 
+<<<<<<< HEAD
         if (landUnitType != LandUnitType.HardyPioneers)
             return;
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         if (curHex.HexType == HexType.Ocean || curHex.HexType == HexType.Mountains
             || curHex.HexType == HexType.Hills || !curHex.HasForest)
         {
@@ -146,6 +159,7 @@ public class LandUnit : Unit
         {
             //warning not enough tools
             Debug.Log("Not enough tools");
+<<<<<<< HEAD
             uiMgr.ShowColonyNotEnoughToolsText(toolsNum);
         }
         else
@@ -154,6 +168,13 @@ public class LandUnit : Unit
             unitStatus = UnitStatus.Clearing;
             toolsNum -= 20;
             ChangeStatusIcon();
+=======
+        }
+        else
+        {
+            unitStatus = UnitStatus.Clearing;
+            toolsNum -= 20;
+>>>>>>> parent of 9e7bc3e (update  new edition)
         }
     }
 
@@ -162,21 +183,28 @@ public class LandUnit : Unit
         if (unitStatus == UnitStatus.Building || curHex.HasTown)
             return;
 
+<<<<<<< HEAD
         if (landUnitType != LandUnitType.HardyPioneers)
             return;
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         Debug.Log("Build Settlement");
 
         if (curHex.HexType == HexType.Ocean || curHex.HexType == HexType.Mountains || curHex.HasForest)
         {
             //warning has to be cleared land
             Debug.Log("Must be on Cleared Land");
+<<<<<<< HEAD
             uiMgr.ShowColonyClearLandText();
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         }
         else if (toolsNum < 20)
         {
             //warning not enough tools
             Debug.Log("Not enough tools");
+<<<<<<< HEAD
             uiMgr.ShowColonyNotEnoughToolsText(toolsNum);
         }
         else if (gameMgr.CheckIfAroundHexHasTown(curHex))
@@ -190,6 +218,13 @@ public class LandUnit : Unit
             unitStatus = UnitStatus.Building;
             toolsNum -= 20;
             ChangeStatusIcon();
+=======
+        }
+        else
+        {
+            unitStatus = UnitStatus.Building;
+            toolsNum -= 20;
+>>>>>>> parent of 9e7bc3e (update  new edition)
         }
     }
 
@@ -222,6 +257,7 @@ public class LandUnit : Unit
         unitStatus = UnitStatus.OnBoard;
     }
 
+<<<<<<< HEAD
     public override void StayOnHex(Hex hex)
     {
         base.StayOnHex(hex);
@@ -236,6 +272,14 @@ public class LandUnit : Unit
 
         if (hex.HexType != HexType.Ocean)
             return; //after this will be boarding ship process
+=======
+    protected override void StayOnHex(Hex hex)
+    {
+        base.StayOnHex(hex);
+
+        if (hex.HexType != HexType.Ocean)
+            return;
+>>>>>>> parent of 9e7bc3e (update  new edition)
 
         //Check again if this ship can be boarded
         NavalUnit ship = gameMgr.CheckIfHexHasOurShipToBoard(hex);

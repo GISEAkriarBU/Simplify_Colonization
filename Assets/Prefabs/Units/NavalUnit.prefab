@@ -34,7 +34,11 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6638646053682593989
 SpriteRenderer:
+<<<<<<< HEAD
   serializedVersion: 3
+=======
+  serializedVersion: 2
+>>>>>>> parent of 9e7bc3e (update  new edition)
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -91,7 +95,10 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+<<<<<<< HEAD
   m_BlendShapeWeights: []
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 --- !u!1 &1163532693369091168
 GameObject:
   m_ObjectHideFlags: 0
@@ -198,20 +205,29 @@ MonoBehaviour:
   curPos: {x: 0, y: 0}
   curHex: {fileID: 0}
   targetHex: {fileID: 0}
+<<<<<<< HEAD
   targetUnit: {fileID: 0}
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
   isMoving: 0
   visible: 0
   unitSprite: {fileID: 6638646053682593989}
   flagSprite: {fileID: 4095814840629939599}
   borderSprite: {fileID: 3643230956228529744}
   gameMgr: {fileID: 0}
+<<<<<<< HEAD
   uiMgr: {fileID: 0}
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
   navalUnitType: 0
   armed: 0
   cargoHoldNum: 0
   passengers: []
   passengerParent: {fileID: 4793261331611385327}
+<<<<<<< HEAD
   cargoList: []
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 --- !u!1 &4793261331611385327
 GameObject:
   m_ObjectHideFlags: 0
@@ -277,7 +293,11 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3643230956228529744
 SpriteRenderer:
+<<<<<<< HEAD
   serializedVersion: 3
+=======
+  serializedVersion: 2
+>>>>>>> parent of 9e7bc3e (update  new edition)
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -334,7 +354,10 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+<<<<<<< HEAD
   m_BlendShapeWeights: []
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 --- !u!1 &5930204781586567200
 GameObject:
   m_ObjectHideFlags: 0
@@ -369,7 +392,11 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4095814840629939599
 SpriteRenderer:
+<<<<<<< HEAD
   serializedVersion: 3
+=======
+  serializedVersion: 2
+>>>>>>> parent of 9e7bc3e (update  new edition)
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -426,4 +453,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+<<<<<<< HEAD
   m_BlendShapeWeights: []
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)

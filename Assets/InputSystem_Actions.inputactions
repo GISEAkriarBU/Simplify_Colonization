@@ -13,8 +13,12 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": true,
                     "priority": 0
+=======
+                    "initialStateCheck": true
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Look",
@@ -23,8 +27,12 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": true,
                     "priority": 0
+=======
+                    "initialStateCheck": true
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Attack",
@@ -33,8 +41,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Interact",
@@ -43,8 +55,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "Hold",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Crouch",
@@ -53,8 +69,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Jump",
@@ -63,8 +83,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Previous",
@@ -73,8 +97,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Next",
@@ -83,8 +111,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Sprint",
@@ -93,8 +125,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Zoom",
@@ -103,8 +139,12 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": true,
                     "priority": 0
+=======
+                    "initialStateCheck": true
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 }
             ],
             "bindings": [
@@ -517,8 +557,12 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Submit",
@@ -527,8 +571,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Cancel",
@@ -537,8 +585,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Point",
@@ -547,8 +599,12 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": true,
                     "priority": 0
+=======
+                    "initialStateCheck": true
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "Click",
@@ -557,8 +613,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": true,
                     "priority": 0
+=======
+                    "initialStateCheck": true
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "RightClick",
@@ -567,8 +627,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "MiddleClick",
@@ -577,8 +641,12 @@
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "ScrollWheel",
@@ -587,8 +655,12 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "TrackedDevicePosition",
@@ -597,8 +669,12 @@
                     "expectedControlType": "Vector3",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 },
                 {
                     "name": "TrackedDeviceOrientation",
@@ -607,8 +683,12 @@
                     "expectedControlType": "Quaternion",
                     "processors": "",
                     "interactions": "",
+<<<<<<< HEAD
                     "initialStateCheck": false,
                     "priority": 0
+=======
+                    "initialStateCheck": false
+>>>>>>> parent of 9e7bc3e (update  new edition)
                 }
             ],
             "bindings": [

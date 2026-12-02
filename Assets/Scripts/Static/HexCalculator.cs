@@ -106,6 +106,7 @@ public static class HexCalculator
         }
         return hexArray;
     }
+<<<<<<< HEAD
 
     public static Faction CheckNeverMetFaction(Hex[,] hexes, Unit playerUnit)
     {
@@ -290,4 +291,6 @@ public static class HexCalculator
         }
         return false;
     }
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 }

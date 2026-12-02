@@ -12,5 +12,8 @@ public class LandUnitData : ScriptableObject
     public bool armed;
     public bool hasMusket;
     public bool hasHorse;
+<<<<<<< HEAD
     public int price;
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 }

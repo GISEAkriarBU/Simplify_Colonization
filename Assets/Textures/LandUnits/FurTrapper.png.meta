@@ -43,7 +43,11 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
     filterMode: 1
+=======
+    filterMode: 0
+>>>>>>> parent of 9e7bc3e (update  new edition)
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -109,7 +113,11 @@ TextureImporter:
       name: FurTrapper_0
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 249
+=======
+        x: 121
+>>>>>>> parent of 9e7bc3e (update  new edition)
         y: 94
         width: 453
         height: 792
@@ -131,7 +139,11 @@ TextureImporter:
       name: FurTrapper_1
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 250
+=======
+        x: 122
+>>>>>>> parent of 9e7bc3e (update  new edition)
         y: 463
         width: 8
         height: 14
@@ -153,7 +165,11 @@ TextureImporter:
       name: FurTrapper_2
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 247
+=======
+        x: 119
+>>>>>>> parent of 9e7bc3e (update  new edition)
         y: 449
         width: 9
         height: 11

@@ -59,26 +59,41 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Update is called once per frame
     void Update()
     {
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void OnDrop(PointerEventData eventData)
     {
+<<<<<<< HEAD
         if (centerHex || hex.Labor != null)
+=======
+        if (centerHex || hex == null || hex.Labor != null)
+>>>>>>> parent of 9e7bc3e (update  new edition)
             return;
 
         GameObject unitObj = eventData.pointerDrag;
         UnitDrag unitDrag = unitObj.GetComponent<UnitDrag>();
 
+<<<<<<< HEAD
         if (unitDrag == null)
             return;
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         unitDrag.QuitOldTerrainSlot(); //old slot remove this labor
         unitDrag.WorkAtNewTerrainSlot(this); //this slot is remembered in this labor
 
@@ -87,17 +102,32 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
 
         unitDrag.LandUnit.UnitStatus = UnitStatus.WorkInField;
         hex.Labor = unitDrag.LandUnit;
+<<<<<<< HEAD
 
         uiMgr.SelectProfession(this);
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void HexSlotInit(Hex hexData)
     {
+<<<<<<< HEAD
         if (hexData != null)
         {
             hex = hexData;
             terrainImage.sprite = hex.TerrainSprite.sprite;
             SetupNormalYield();
+=======
+        //reset first, so icons from a previously opened town never stay on screen
+        forestImage.gameObject.SetActive(false);
+        townImage.gameObject.SetActive(false);
+
+        if (hexData != null)
+        {
+            terrainImage.enabled = true;
+            hex = hexData;
+            terrainImage.sprite = hex.TerrainSprite.sprite;
+>>>>>>> parent of 9e7bc3e (update  new edition)
 
             if (hex.HasForest)
             {
@@ -111,6 +141,7 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
                 townImage.gameObject.SetActive(true);
             }
         }
+<<<<<<< HEAD
     }
 
     public GameObject GenerateYieldIcon(int i)
@@ -227,3 +258,13 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
             actualYield[id] = normalYield[id];
     }
 }
+=======
+        else
+        {
+            //no hex here (edge of the map)
+            hex = null;
+            terrainImage.enabled = false;
+        }
+    }
+}
+>>>>>>> parent of 9e7bc3e (update  new edition)

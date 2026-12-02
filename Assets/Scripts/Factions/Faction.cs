@@ -64,6 +64,7 @@ public class Faction : MonoBehaviour
     private bool isTropicalNatives;
     public bool IsTropicalNatives { get { return isTropicalNatives; } }
 
+<<<<<<< HEAD
     [SerializeField]
     private int money = 1000;
     public int Money { get { return money; } set { money = value; } }
@@ -80,6 +81,8 @@ public class Faction : MonoBehaviour
     private bool atPeaceWithPlayer = true;
     public bool AtPeaceWithPlayer { get { return atPeaceWithPlayer; } set { atPeaceWithPlayer = value; } }
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -101,6 +104,9 @@ public class Faction : MonoBehaviour
         unitIcon = data.unitIcon;
         townIcon = data.townIcon;
         isTropicalNatives = data.isTropicalNatives;
+<<<<<<< HEAD
         leaderSprite = data.leaderSprite;
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 }

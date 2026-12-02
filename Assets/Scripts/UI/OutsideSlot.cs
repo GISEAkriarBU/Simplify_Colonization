@@ -22,10 +22,13 @@ public class OutsideSlot : MonoBehaviour, IDropHandler
     {
         GameObject unitObj = eventData.pointerDrag;
         UnitDrag unitDrag = unitObj.GetComponent<UnitDrag>();
+<<<<<<< HEAD
 
         if (unitDrag == null)
             return;
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         unitDrag.IconParent = transform;
 
         unitDrag.QuitOldTerrainSlot(); //old slot remove this labor

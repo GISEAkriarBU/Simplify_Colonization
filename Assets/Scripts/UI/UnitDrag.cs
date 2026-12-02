@@ -3,7 +3,11 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
 
+<<<<<<< HEAD
 public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IPointerClickHandler
+=======
+public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
+>>>>>>> parent of 9e7bc3e (update  new edition)
 {
     [SerializeField]
     private Image unitImage;
@@ -19,6 +23,7 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [SerializeField]
     private TerrainSlot terrainSlot;
 
+<<<<<<< HEAD
     [SerializeField]
     private Image statusIcon;
 
@@ -28,17 +33,32 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     void Awake()
     {
         uiMgr = UIManager.instance;
+=======
+    private CanvasGroup canvasGroup;
+
+    void Awake()
+    {
+        //lets the dragged icon ignore raycasts, so the slot under the mouse receives the drop
+        canvasGroup = GetComponent<CanvasGroup>();
+        if (canvasGroup == null)
+            canvasGroup = gameObject.AddComponent<CanvasGroup>();
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Update is called once per frame
     void Update()
     {
+<<<<<<< HEAD
         
     }
 
@@ -54,6 +74,9 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
                 uiMgr.ToggleOrderPanel(true);
             }
         }
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void UnitInit(LandUnit landUnit)
@@ -64,30 +87,46 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
 
     public void OnBeginDrag(PointerEventData eventData)
     {
+<<<<<<< HEAD
         if (uiMgr.InEurope)
             return;
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         iconParent = transform.parent;
         transform.SetParent(transform.root);
         transform.SetAsLastSibling();
         unitImage.raycastTarget = false;
+<<<<<<< HEAD
+=======
+        canvasGroup.blocksRaycasts = false;
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void OnDrag(PointerEventData eventData)
     {
+<<<<<<< HEAD
         if (uiMgr.InEurope)
             return;
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         transform.position = Mouse.current.position.value;
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
+<<<<<<< HEAD
         if (uiMgr.InEurope)
             return;
 
         transform.SetParent(iconParent);
         unitImage.raycastTarget = true;
+=======
+        transform.SetParent(iconParent);
+        unitImage.raycastTarget = true;
+        canvasGroup.blocksRaycasts = true;
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void QuitOldTerrainSlot()
@@ -95,9 +134,12 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (terrainSlot != null)
         {
             terrainSlot.Hex.Labor = null;
+<<<<<<< HEAD
             terrainSlot.ReduceTownYield();
             terrainSlot.RemoveYieldIcons();
             terrainSlot.Hex.YieldID = -1;//no yield
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
             terrainSlot = null;
         }
     }
@@ -106,6 +148,7 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     {
         this.terrainSlot = terrainSlot;
     }
+<<<<<<< HEAD
 
     public void CheckStatusIcon()
     {
@@ -124,3 +167,6 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         }
     }
 }
+=======
+}
+>>>>>>> parent of 9e7bc3e (update  new edition)

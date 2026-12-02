@@ -11,5 +11,8 @@ public class NavalUnitData : ScriptableObject
     public Sprite shipIcon;
     public bool armed;
     public int cargoHoldNum;
+<<<<<<< HEAD
     public int price;
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
 }

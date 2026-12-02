@@ -1,6 +1,10 @@
+<<<<<<< HEAD
 using System.Collections;
 using System.Collections.Generic;
 using UnityEditor.Experimental.GraphView;
+=======
+using System.Collections.Generic;
+>>>>>>> parent of 9e7bc3e (update  new edition)
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -29,6 +33,13 @@ public class GameManager : MonoBehaviour
     [SerializeField]
     private bool showingText;
 
+<<<<<<< HEAD
+=======
+    [Header("Debug")]
+    [SerializeField]
+    private bool revealAllHexes = true; //tick = whole map visible (no fog / dark)
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     [SerializeField]
     private int oceanEdgeIndex;
 
@@ -58,10 +69,13 @@ public class GameManager : MonoBehaviour
     public Unit CurUnit { get { return curUnit; } set { curUnit = value; } }
 
     [SerializeField]
+<<<<<<< HEAD
     private Unit curTarget;
     public Unit CurTarget { get { return curTarget; } set { curTarget = value; } }
 
     [SerializeField]
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     private Unit curAiUnit;
     public Unit CurAiUnit { get { return curAiUnit; } set { curAiUnit = value; } }
 
@@ -106,6 +120,7 @@ public class GameManager : MonoBehaviour
     public const int TROPICALNORTH = HEIGHT - 30; //30
     public const int TROPICALSOUTH = 30;
 
+<<<<<<< HEAD
     [SerializeField]
     private ProductData[] productData;
     public ProductData[] ProductData { get { return productData; } }
@@ -130,11 +145,17 @@ public class GameManager : MonoBehaviour
     private bool firstTimeMakeLandfall = false;
     public bool FirstTimeMakeLandfall { get { return firstTimeMakeLandfall; } set { firstTimeMakeLandfall = value; } }
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     public static GameManager instance;
 
     void Awake()
     {
         instance = this;
+<<<<<<< HEAD
+=======
+        Hex.RevealAllHexes = revealAllHexes;
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -150,12 +171,23 @@ public class GameManager : MonoBehaviour
         GenerateAllNativeTowns();
         GenerateAllNativeUnits();
 
+<<<<<<< HEAD
         ShowFirstKingDialogText();
+=======
+        if (curUnit == null)
+            SelectPlayerFirstUnit();
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Update is called once per frame
     void Update()
     {
+<<<<<<< HEAD
+=======
+        if (Keyboard.current == null)
+            return;
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
         if (Keyboard.current.iKey.wasPressedThisFrame)
             ToggleHexText();
 
@@ -164,9 +196,12 @@ public class GameManager : MonoBehaviour
 
         if (Keyboard.current.backspaceKey.wasPressedThisFrame)
             Endturn();
+<<<<<<< HEAD
 
         if (Keyboard.current.eKey.wasPressedThisFrame)
             EuropePanel();
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     private void GenerateAllHexes()
@@ -222,6 +257,7 @@ public class GameManager : MonoBehaviour
 
     public void SelectPlayerFaction()
     {
+<<<<<<< HEAD
         int i = Settings.playerNationId;
         playerFaction = factions[i];
     }
@@ -230,6 +266,16 @@ public class GameManager : MonoBehaviour
     {
         int x = WIDTH - 2; //near right edge of a map
         int y = yPos;
+=======
+        int i = 3; //Netherland
+        playerFaction = factions[i];
+    }
+
+    private void GenerateEuropeanShip(Faction faction)
+    {
+        int x = WIDTH - 1; //near right edge of a map
+        int y = Random.Range(0, HEIGHT);
+>>>>>>> parent of 9e7bc3e (update  new edition)
         Hex hex = allHexes[x, y];
 
         GameObject obj = Instantiate(navalUnitPrefab, hex.Pos, Quaternion.identity, faction.UnitParent);
@@ -246,16 +292,20 @@ public class GameManager : MonoBehaviour
             CameraController.instance.MoveCamera(ship.CurPos);
             ship.Visible = true;
         }
+<<<<<<< HEAD
         else
         {
             Hex destinationHex = FindNearestLandHexToLand(yPos);
             if (destinationHex != null)
                 ship.SetUnitDestination(destinationHex);
         }
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     private void GenerateAllEuropeanShips()
     {
+<<<<<<< HEAD
         int interval = HEIGHT / 5;
         int n = HEIGHT;
 
@@ -273,6 +323,11 @@ public class GameManager : MonoBehaviour
             int yPosition = spots[index];
             spots.RemoveAt(index);
             GenerateEuropeanShip(factions[i], yPosition);
+=======
+        for (int i = 0; i < 5; i++)
+        {
+            GenerateEuropeanShip(factions[i]);
+>>>>>>> parent of 9e7bc3e (update  new edition)
         }
     }
 
@@ -296,12 +351,15 @@ public class GameManager : MonoBehaviour
 
     public void ClearDarkFogAroundUnit(Unit unit)
     {
+<<<<<<< HEAD
         if (unit == null)
             return;
 
         if (unit.CurHex == null)
             return;
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         unit.CurHex.DiscoverHex();
 
         List<Hex> adjHexes = HexCalculator.GetHexAround(allHexes, unit.CurHex);
@@ -325,6 +383,7 @@ public class GameManager : MonoBehaviour
                 curUnit.gameObject.SetActive(false);
         }
 
+<<<<<<< HEAD
         if (unit.UnitType == UnitType.Land && unit.UnitStatus != UnitStatus.WorkInField && unit.UnitStatus != UnitStatus.Hidden)
         {
             unit.gameObject.SetActive(true);
@@ -337,6 +396,14 @@ public class GameManager : MonoBehaviour
             CameraController.instance.MoveCamera(curUnit.transform.position);
 
         HideOtherLandUnits(curUnit);
+=======
+        unit.gameObject.SetActive(true);
+        unit.SetUnitToFrontLayerOrder();
+
+        curUnit = unit;
+        //UpdateCanGoHex();
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
         FocusPlayerUnit(curUnit);
         //Debug.Log(curUnit);
     }
@@ -438,7 +505,11 @@ public class GameManager : MonoBehaviour
         GameObject obj = Instantiate(landUnitPrefab, hex.Pos, Quaternion.identity, ship.PassengerParent.transform);
         LandUnit unit = obj.GetComponent<LandUnit>();
 
+<<<<<<< HEAD
         unit.UnitInit(this, UIManager.instance, faction, landUnitData[unitId]);
+=======
+        unit.UnitInit(this, faction, landUnitData[unitId]);
+>>>>>>> parent of 9e7bc3e (update  new edition)
         unit.SetupPosition(hex);
 
         unit.UnitStatus = UnitStatus.OnBoard;
@@ -484,6 +555,10 @@ public class GameManager : MonoBehaviour
             i = 0;
 
         SelectPlayerUnit(playerFaction.Units[i]);
+<<<<<<< HEAD
+=======
+        CameraController.instance.MoveCamera(curUnit.transform.position);
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void GenerateTown(Faction faction, Hex curHex)
@@ -533,7 +608,11 @@ public class GameManager : MonoBehaviour
         GameObject obj = Instantiate(landUnitPrefab, hex.Pos, Quaternion.identity, faction.UnitParent);
         LandUnit unit = obj.GetComponent<LandUnit>();
 
+<<<<<<< HEAD
         unit.UnitInit(this, UIManager.instance, faction, landUnitData[unitId]);
+=======
+        unit.UnitInit(this, faction, landUnitData[unitId]);
+>>>>>>> parent of 9e7bc3e (update  new edition)
         unit.SetupPosition(hex);
         unit.ShowHideSprite(show);
 
@@ -548,10 +627,14 @@ public class GameManager : MonoBehaviour
             {
                 int id = factions[i].IsTropicalNatives ? 4 : 3;  //Tropical or Plain Indians
 
+<<<<<<< HEAD
                 for (int j = 0; j < 2; j++)
                 {
                     GenerateLandUnit(factions[i], town.CurHex, id, false);
                 }
+=======
+                GenerateLandUnit(factions[i], town.CurHex, id, false);
+>>>>>>> parent of 9e7bc3e (update  new edition)
             }
         }
     }
@@ -562,7 +645,10 @@ public class GameManager : MonoBehaviour
         {
             unit.CurHex.ClearForest();
             unit.UnitStatus = UnitStatus.None;
+<<<<<<< HEAD
             unit.ChangeStatusIcon();
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         }
     }
 
@@ -572,7 +658,10 @@ public class GameManager : MonoBehaviour
         {
             GenerateTown(faction, unit.CurHex);
             unit.UnitStatus = UnitStatus.None;
+<<<<<<< HEAD
             unit.ChangeStatusIcon();
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         }
     }
 
@@ -612,6 +701,7 @@ public class GameManager : MonoBehaviour
 
     public void Endturn()
     {
+<<<<<<< HEAD
         if (playerTurn == false)
             return;
 
@@ -625,6 +715,22 @@ public class GameManager : MonoBehaviour
         EuropeManager.instance.UpdateShipInTransitTurn();
 
         Debug.Log("End Turn");
+=======
+        if (curUnit != null)
+            curUnit.ToggleBorder(false, Color.green);
+
+        Debug.Log("End Turn");
+
+        if (AIManager.instance == null)
+        {
+            Debug.LogError("AIManager component is missing in the scene! Add it to the GameManager object. Skipping AI turn.");
+            ResetAllUnits(playerFaction);
+            gameTurn++;
+            playerTurn = true;
+            return;
+        }
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
         playerTurn = false;
         AIManager.instance.StartAITurn();
     }
@@ -651,6 +757,7 @@ public class GameManager : MonoBehaviour
         UIManager.instance.ToggleTownPanel(true);
         UIManager.instance.SetupCurrentTown(curTown.CurHex, aroundHexes);
     }
+<<<<<<< HEAD
 
     public void AccumulateStockAllTowns()
     {
@@ -1125,3 +1232,6 @@ public class GameManager : MonoBehaviour
         }
     }
 }
+=======
+}
+>>>>>>> parent of 9e7bc3e (update  new edition)

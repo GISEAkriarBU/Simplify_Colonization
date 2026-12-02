@@ -37,7 +37,11 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
     filterMode: 1
+=======
+    filterMode: 0
+>>>>>>> parent of 9e7bc3e (update  new edition)
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -103,10 +107,17 @@ TextureImporter:
       name: Tropical_Indians_0
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 316
         y: 88
         width: 509
         height: 879
+=======
+        x: 157
+        y: 68
+        width: 564
+        height: 956
+>>>>>>> parent of 9e7bc3e (update  new edition)
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

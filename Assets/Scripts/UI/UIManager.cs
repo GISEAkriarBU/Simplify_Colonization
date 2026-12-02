@@ -1,7 +1,11 @@
 using System.Collections.Generic;
+<<<<<<< HEAD
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+=======
+using UnityEngine;
+>>>>>>> parent of 9e7bc3e (update  new edition)
 
 public class UIManager : MonoBehaviour
 {
@@ -29,6 +33,7 @@ public class UIManager : MonoBehaviour
     private List<GameObject> allUnitDrags;
     public List<GameObject> AllUnitDrags { get { return allUnitDrags; } set { allUnitDrags = value; } }
 
+<<<<<<< HEAD
     [SerializeField]
     private TerrainSlot currentSlot;
 
@@ -155,6 +160,11 @@ public class UIManager : MonoBehaviour
     public static UIManager instance;
 
     void Awake()
+=======
+    public static UIManager instance;
+
+    private void Awake()
+>>>>>>> parent of 9e7bc3e (update  new edition)
     {
         instance = this;
     }
@@ -162,31 +172,43 @@ public class UIManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Update is called once per frame
     void Update()
     {
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void SetupHexSlots(Hex centerHex, Hex[] aroundHexes)
     {
         centerSlot.HexSlotInit(centerHex);
 
+<<<<<<< HEAD
         //Setup auto Food production on CenterSlot
         if (centerSlot.Hex.YieldID == -1)
             centerSlot.SelectYield(0); //Change to Food
         else
             centerSlot.AdjustActualYield(); //Already Food
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
         for (int i = 0; i < areaSlots.Length; i++)
         {
             areaSlots[i].HexSlotInit(aroundHexes[i]);
         }
     }
 
+<<<<<<< HEAD
     public void DestroyOldUnitDrag()
     {
         if (inEurope)
@@ -205,6 +227,15 @@ public class UIManager : MonoBehaviour
             }
             allUnitDrags.Clear();
         }
+=======
+    private void DestroyOldUnitDrag()
+    {
+        foreach (GameObject obj in allUnitDrags)
+        {
+            Destroy(obj);
+        }
+        allUnitDrags.Clear();
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     private void HideUnitWorkInTown(Hex hex)
@@ -257,17 +288,22 @@ public class UIManager : MonoBehaviour
         if (show == false)
         {
             DestroyOldUnitDrag();
+<<<<<<< HEAD
             RemoveAllYieldIcons();
             HideUnitWorkInTown(GameManager.instance.CurTown.CurHex);
             DestroyAllShipIcons();
             DisableAllCargoSlots(cargoSlots);
             DeleteAllCargoDragsInSlots(cargoSlots);
+=======
+            HideUnitWorkInTown(GameManager.instance.CurTown.CurHex);
+>>>>>>> parent of 9e7bc3e (update  new edition)
         }
         townPanel.SetActive(show);
     }
 
     public void SetupCurrentTown(Hex curHex, Hex[] aroundHexes)
     {
+<<<<<<< HEAD
         //Terrain
         SetupHexSlots(curHex, aroundHexes);
 
@@ -886,3 +922,12 @@ public class UIManager : MonoBehaviour
         unitDrag.UnitInit(landUnit);
     }
 }
+=======
+        DestroyOldUnitDrag(); //pressing Enter twice must not create duplicate icons
+
+        SetupHexSlots(curHex, aroundHexes);
+        SetupUnitDragOutsideTown(curHex);
+        SetupUnitDragWorkingInTerrain();
+    }
+}
+>>>>>>> parent of 9e7bc3e (update  new edition)

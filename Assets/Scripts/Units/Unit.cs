@@ -16,9 +16,13 @@ public enum UnitStatus
     Clearing,
     Building,
     WorkInField,
+<<<<<<< HEAD
     WorkInTown,
     Hidden,
     ToBoard
+=======
+    WorkInTown
+>>>>>>> parent of 9e7bc3e (update  new edition)
 }
 
 public class Unit : MonoBehaviour, IPointerClickHandler
@@ -68,10 +72,13 @@ public class Unit : MonoBehaviour, IPointerClickHandler
     public Hex TargetHex { get { return targetHex; } set { targetHex = value; } }
 
     [SerializeField]
+<<<<<<< HEAD
     protected Unit targetUnit;
     public Unit TargetUnit { get { return targetUnit; } set { targetUnit = value; } }
 
     [SerializeField]
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     protected bool isMoving = false;
     public bool IsMoving { get { return isMoving; } set { isMoving = value; } }
 
@@ -92,6 +99,7 @@ public class Unit : MonoBehaviour, IPointerClickHandler
     [SerializeField]
     protected SpriteRenderer borderSprite;
 
+<<<<<<< HEAD
     [Header("Status")]
     [SerializeField]
     protected SpriteRenderer statusSprite;
@@ -116,6 +124,15 @@ public class Unit : MonoBehaviour, IPointerClickHandler
     void Start()
     {
         
+=======
+    [SerializeField]
+    protected GameManager gameMgr;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     // Update is called once per frame
@@ -136,6 +153,7 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         }
     }
 
+<<<<<<< HEAD
     public void OnPointerClick(PointerEventData eventData)
     {
         //Debug.Log("Mouse Click");
@@ -169,10 +187,18 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         }
     }
 
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     public void SetupPosition(Hex hex)
     {
         curHex = hex;
         curPos = hex.Pos;
+<<<<<<< HEAD
+=======
+
+        if (!hex.UnitsInHex.Contains(this))
+            hex.UnitsInHex.Add(this);
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     public void ToggleBorder(bool flag, Color32 color)
@@ -199,13 +225,47 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         flagSprite.sortingOrder = 3;
     }
 
+<<<<<<< HEAD
+=======
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        //Debug.Log("Mouse Click");
+        if (eventData.button == PointerEventData.InputButton.Left)
+        {
+            if (faction == gameMgr.PlayerFaction)
+            {
+                gameMgr.SelectPlayerUnit(this);
+            }
+        }
+
+        if (eventData.button == PointerEventData.InputButton.Right)
+        {
+            if (gameMgr.CheckIfHexIsAdjacent(gameMgr.CurUnit.CurHex, curHex))
+            {
+                if (faction == gameMgr.PlayerFaction)//same side unit
+                    gameMgr.CurUnit.PrepareMoveToHex(curHex);
+                else//diff side unit
+                    Debug.Log($"{gameMgr.CurUnit} Attacks {unitName}");
+            }
+        }
+    }
+
+>>>>>>> parent of 9e7bc3e (update  new edition)
     public virtual void PrepareMoveToHex(Hex target) //Begin to move by RC or AI auto movement
     {
         //Debug.Log($"MoveCost-{target.MoveCost}");
         //Debug.Log($"UnitMovementP-{movePoint}");
 
         if (target.MoveCost > movePoint)
+<<<<<<< HEAD
             return;
+=======
+        {
+            Debug.Log($"[Unit] {unitName} cannot move: hex cost {target.MoveCost} > move points {movePoint}. " +
+                "If this says 0, set Move Point Max in the unit's Data asset."); //DEBUG - remove later
+            return;
+        }
+>>>>>>> parent of 9e7bc3e (update  new edition)
 
         isMoving = true;
         targetHex = target;
@@ -213,11 +273,17 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 
         if (faction == gameMgr.PlayerFaction)
             gameMgr.LeaveSeenFogAroundUnit(this);
+<<<<<<< HEAD
 
         gameMgr.ShowOtherLandUnits(this);
     }
 
     public virtual void StayOnHex(Hex targetHex)
+=======
+    }
+
+    protected virtual void StayOnHex(Hex targetHex)
+>>>>>>> parent of 9e7bc3e (update  new edition)
     {
         //Old Hex
         curHex.UnitsInHex.Remove(this);
@@ -235,7 +301,10 @@ public class Unit : MonoBehaviour, IPointerClickHandler
             gameMgr.ClearDarkFogAroundUnit(this);
             ToggleBorder(true, Color.green);
         }
+<<<<<<< HEAD
         gameMgr.HideOtherLandUnits(this);
+=======
+>>>>>>> parent of 9e7bc3e (update  new edition)
     }
 
     private void MoveToHex()
@@ -256,6 +325,7 @@ public class Unit : MonoBehaviour, IPointerClickHandler
                 gameMgr.ClearDarkFogAroundEveryUnit(faction);
         }
     }
+<<<<<<< HEAD
 
     public void AttackUnit(Hex target, Unit defender) //Begin to Attack
     {
@@ -321,3 +391,6 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         destinationHex = hex;
     }
 }
+=======
+}
+>>>>>>> parent of 9e7bc3e (update  new edition)
