@@ -15,10 +15,7 @@ MonoBehaviour:
   hexName: Desert
   type: 6
   terrainSprites:
-  - {fileID: 21300000, guid: a120f9ea35b3668468cb91e7d7d5924f, type: 3}
-  - {fileID: 21300000, guid: 68160d681d3b9e144a7605161361443a, type: 3}
-  - {fileID: 21300000, guid: a50aa4e0ae6d3ca4fae63110a3c4d315, type: 3}
-  - {fileID: 21300000, guid: 70c2c81d807653c47b5b5247be87ae1d, type: 3}
+  - {fileID: 92286958256660841, guid: a9a9a840818aac6488c38868b812d90d, type: 3}
   forestSprites:
   - {fileID: 21300000, guid: e62b438e3455a3d41b61deb1f4d61f1a, type: 3}
   - {fileID: 21300000, guid: 0c6f9fe02657eb448a0512912f3ba589, type: 3}
