@@ -15,6 +15,6 @@ MonoBehaviour:
   id: 13
   productName: Trade Goods
   icons:
-  - {fileID: 21300000, guid: 71d484def9eb9224c99a797945799e79, type: 3}
+  - {fileID: 1259504461367679878, guid: ae9ad1e16f780e641bc7a8606fbc3890, type: 3}
   startBid: 2
   startAsk: 3

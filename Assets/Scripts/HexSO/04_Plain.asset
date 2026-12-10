@@ -17,9 +17,7 @@ MonoBehaviour:
   terrainSprites:
   - {fileID: -1211580564991457263, guid: a9a9a840818aac6488c38868b812d90d, type: 3}
   forestSprites:
-  - {fileID: 21300000, guid: 2e1c9fb7ff0891645bc0a5b7ea9efdc6, type: 3}
-  - {fileID: 21300000, guid: 6753a040066c6f74092185e53c71da42, type: 3}
-  - {fileID: 21300000, guid: cab25e357eef3d449a02e4fe98b3022d, type: 3}
-  - {fileID: 21300000, guid: e17b8a148a198744b9dbff3e8e0472a5, type: 3}
+  - {fileID: 3107290272781772110, guid: 2e32c0c8f2590b64f9772fee7b7f72c7, type: 3}
+  - {fileID: 3355092405421770405, guid: 2e32c0c8f2590b64f9772fee7b7f72c7, type: 3}
   resourceYield: 0500000003000000030000000300000004000000040000000000000000000000
   moveCost: 1
